@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  color: white;
+  height: 100vh;
+  overflow: hidden;
+
+  /* 배경 이미지 */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* 전환 효과 */
+  transition: background-image 0.6s ease;
+}
+
+/* 전체 어둡게 덮는 레이어 */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 0;
+}
+
+/* 중앙 정렬 */
+#container {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  height: 100%;
+  text-align: center;
+}
+
+/* 타이머 박스 */
+#time {
+  
+  font-size: 72px;
+  font-weight: 300;
+  font-family: monospace;
+  letter-spacing: 2px;
+
+  background: rgba(0, 0, 0, 0.35);
+  padding: 20px 40px;
+  border-radius: 12px;
+
+  backdrop-filter: blur(2px);
+  margin-bottom: 20px;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+#time span {
+  display: inline-block;
+  transform: translateX(-20px);
+}
+
+/* 현재 작업 */
+#task {
+  font-size: 28px;
+  margin-bottom: 10px;
+  opacity: 0.95;
+  font-weight: bold;
+  
+}
+
+/* 일정 정보 */
+#scheduleInfo {
+  font-size: 18px;
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+/* 버튼 영역 */
+button, select {
+  font-size: 14px;
+  padding: 8px 12px;
+  margin: 5px;
+  margin-bottom: 20px;
+
+  border: none;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.15);
+  color: white;
+
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+
+}
+
+button:hover, select:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+#current {
+    font-size: 36px;
+    font-weight: bold;
+}
